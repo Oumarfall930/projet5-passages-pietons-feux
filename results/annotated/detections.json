@@ -1,0 +1,2161 @@
+{
+ "scene_000.jpg": [],
+ "scene_001.jpg": [],
+ "scene_002.jpg": [],
+ "scene_003.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    286.0,
+    258.0,
+    415.0,
+    351.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_004.jpg": [],
+ "scene_005.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    114.0,
+    122.0,
+    134.0,
+    140.0
+   ]
+  }
+ ],
+ "scene_006.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    317.0,
+    206.0,
+    351.0,
+    239.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    538.0,
+    132.0,
+    569.0,
+    161.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    352.0,
+    215.0,
+    458.0,
+    265.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_007.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    357.0,
+    151.0,
+    383.0,
+    173.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    42.0,
+    287.0,
+    470.0,
+    357.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_008.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    350.0,
+    174.0,
+    386.0,
+    209.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    125.0,
+    242.0,
+    440.0,
+    340.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_009.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    478.0,
+    75.0,
+    505.0,
+    101.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    208.0,
+    281.0,
+    513.0,
+    379.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_010.jpg": [],
+ "scene_011.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    402.0,
+    185.0,
+    426.0,
+    205.0
+   ]
+  }
+ ],
+ "scene_012.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    424.0,
+    89.0,
+    444.0,
+    109.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    372.0,
+    186.0,
+    391.0,
+    204.0
+   ]
+  }
+ ],
+ "scene_013.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    367.0,
+    55.0,
+    393.0,
+    80.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    58.0,
+    260.0,
+    430.0,
+    333.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_014.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    59.0,
+    275.0,
+    535.0,
+    367.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_015.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    383.0,
+    65.0,
+    416.0,
+    96.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    273.0,
+    116.0,
+    301.0,
+    142.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    300.0,
+    256.0,
+    414.0,
+    358.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_016.jpg": [],
+ "scene_017.jpg": [],
+ "scene_018.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    49.0,
+    149.0,
+    64.0,
+    163.0
+   ]
+  }
+ ],
+ "scene_019.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    477.0,
+    47.0,
+    498.0,
+    65.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    72.0,
+    286.0,
+    591.0,
+    400.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_020.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    65.0,
+    93.0,
+    94.0,
+    119.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    108.0,
+    271.0,
+    458.0,
+    351.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_021.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    165.0,
+    77.0,
+    191.0,
+    101.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    535.0,
+    126.0,
+    544.0,
+    137.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    152.0,
+    269.0,
+    320.0,
+    377.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_022.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    474.0,
+    154.0,
+    506.0,
+    181.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    243.0,
+    278.0,
+    462.0,
+    311.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_023.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    506.0,
+    232.0,
+    537.0,
+    258.0
+   ]
+  }
+ ],
+ "scene_024.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    380.0,
+    261.0,
+    495.0,
+    288.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_025.jpg": [],
+ "scene_026.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    384.0,
+    144.0,
+    418.0,
+    178.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    518.0,
+    181.0,
+    539.0,
+    202.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    46.0,
+    305.0,
+    529.0,
+    401.0
+   ],
+   "n_bands": 4
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    350.0,
+    376.0,
+    445.0,
+    402.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_027.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    130.0,
+    248.0,
+    445.0,
+    318.0
+   ],
+   "n_bands": 7
+  }
+ ],
+ "scene_028.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    158.0,
+    265.0,
+    414.0,
+    322.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_029.jpg": [],
+ "scene_030.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    462.0,
+    129.0,
+    490.0,
+    155.0
+   ]
+  }
+ ],
+ "scene_031.jpg": [],
+ "scene_032.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    122.0,
+    207.0,
+    143.0,
+    223.0
+   ]
+  }
+ ],
+ "scene_033.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    498.0,
+    81.0,
+    516.0,
+    96.0
+   ]
+  }
+ ],
+ "scene_034.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    64.0,
+    163.0,
+    87.0,
+    186.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    158.0,
+    260.0,
+    339.0,
+    356.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_035.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    58.0,
+    90.0,
+    75.0,
+    106.0
+   ]
+  }
+ ],
+ "scene_036.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    297.0,
+    175.0,
+    312.0,
+    189.0
+   ]
+  }
+ ],
+ "scene_037.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    35.0,
+    277.0,
+    582.0,
+    385.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_038.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    0.0,
+    266.0,
+    550.0,
+    400.0
+   ],
+   "n_bands": 8
+  }
+ ],
+ "scene_039.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    128.0,
+    89.0,
+    151.0,
+    110.0
+   ]
+  }
+ ],
+ "scene_040.jpg": [],
+ "scene_041.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    94.0,
+    263.0,
+    640.0,
+    381.0
+   ],
+   "n_bands": 7
+  }
+ ],
+ "scene_042.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    411.0,
+    154.0,
+    429.0,
+    171.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    168.0,
+    273.0,
+    494.0,
+    383.0
+   ],
+   "n_bands": 6
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    389.0,
+    321.0,
+    584.0,
+    383.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_043.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    350.0,
+    99.0,
+    365.0,
+    113.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    235.0,
+    265.0,
+    600.0,
+    356.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_044.jpg": [],
+ "scene_045.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    363.0,
+    175.0,
+    400.0,
+    211.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    415.0,
+    236.0,
+    440.0,
+    260.0
+   ]
+  }
+ ],
+ "scene_046.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    218.0,
+    95.0,
+    235.0,
+    109.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    268.0,
+    242.0,
+    559.0,
+    298.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_047.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    569.0,
+    93.0,
+    578.0,
+    104.0
+   ]
+  }
+ ],
+ "scene_048.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    233.0,
+    272.0,
+    528.0,
+    359.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_049.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    362.0,
+    168.0,
+    379.0,
+    184.0
+   ]
+  }
+ ],
+ "scene_050.jpg": [],
+ "scene_051.jpg": [],
+ "scene_052.jpg": [],
+ "scene_053.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    240.0,
+    248.0,
+    269.0,
+    276.0
+   ]
+  }
+ ],
+ "scene_054.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    85.0,
+    289.0,
+    577.0,
+    395.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_055.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    164.0,
+    348.0,
+    460.0,
+    413.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_056.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    16.0,
+    287.0,
+    546.0,
+    393.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_057.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    235.0,
+    175.0,
+    270.0,
+    207.0
+   ]
+  }
+ ],
+ "scene_058.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    133.0,
+    246.0,
+    418.0,
+    351.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_059.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    397.0,
+    99.0,
+    406.0,
+    111.0
+   ]
+  }
+ ],
+ "scene_060.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    205.0,
+    258.0,
+    509.0,
+    336.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_061.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    439.0,
+    175.0,
+    473.0,
+    207.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    117.0,
+    297.0,
+    640.0,
+    420.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_062.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    341.0,
+    213.0,
+    368.0,
+    236.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    186.0,
+    277.0,
+    404.0,
+    373.0
+   ],
+   "n_bands": 4
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    336.0,
+    200.0,
+    385.0,
+    253.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_063.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    363.0,
+    120.0,
+    390.0,
+    142.0
+   ]
+  }
+ ],
+ "scene_064.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    245.0,
+    167.0,
+    270.0,
+    190.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    248.0,
+    269.0,
+    591.0,
+    390.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_065.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    481.0,
+    163.0,
+    519.0,
+    199.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    220.0,
+    260.0,
+    441.0,
+    304.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_066.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    447.0,
+    123.0,
+    464.0,
+    139.0
+   ]
+  }
+ ],
+ "scene_067.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    339.0,
+    181.0,
+    359.0,
+    200.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    154.0,
+    268.0,
+    464.0,
+    324.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_068.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    57.0,
+    97.0,
+    95.0,
+    133.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    271.0,
+    240.0,
+    477.0,
+    287.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_069.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    472.0,
+    240.0,
+    510.0,
+    275.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    387.0,
+    145.0,
+    423.0,
+    179.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    222.0,
+    251.0,
+    471.0,
+    304.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_070.jpg": [],
+ "scene_071.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    231.0,
+    193.0,
+    253.0,
+    229.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_072.jpg": [],
+ "scene_073.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    256.0,
+    88.0,
+    287.0,
+    113.0
+   ]
+  }
+ ],
+ "scene_074.jpg": [],
+ "scene_075.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    225.0,
+    58.0,
+    255.0,
+    84.0
+   ]
+  }
+ ],
+ "scene_076.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    379.0,
+    101.0,
+    411.0,
+    133.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    94.0,
+    141.0,
+    125.0,
+    171.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    134.0,
+    273.0,
+    605.0,
+    370.0
+   ],
+   "n_bands": 4
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    381.0,
+    243.0,
+    480.0,
+    268.0
+   ],
+   "n_bands": 3
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    245.0,
+    243.0,
+    318.0,
+    268.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_077.jpg": [],
+ "scene_078.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    33.0,
+    171.0,
+    42.0,
+    183.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    33.0,
+    127.0,
+    42.0,
+    139.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    11.0,
+    127.0,
+    20.0,
+    138.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    11.0,
+    61.0,
+    20.0,
+    73.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    266.0,
+    277.0,
+    394.0,
+    365.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_079.jpg": [],
+ "scene_080.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    157.0,
+    247.0,
+    510.0,
+    322.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_081.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    447.0,
+    101.0,
+    474.0,
+    126.0
+   ]
+  }
+ ],
+ "scene_082.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    199.0,
+    193.0,
+    228.0,
+    218.0
+   ]
+  }
+ ],
+ "scene_083.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    118.0,
+    165.0,
+    152.0,
+    198.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    168.0,
+    78.0,
+    185.0,
+    92.0
+   ]
+  }
+ ],
+ "scene_084.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    306.0,
+    169.0,
+    321.0,
+    183.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    283.0,
+    194.0,
+    433.0,
+    248.0
+   ],
+   "n_bands": 8
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    6.0,
+    213.0,
+    131.0,
+    244.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_085.jpg": [],
+ "scene_086.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    248.0,
+    252.0,
+    500.0,
+    346.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_087.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    116.0,
+    165.0,
+    142.0,
+    191.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    213.0,
+    278.0,
+    421.0,
+    391.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_088.jpg": [],
+ "scene_089.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    551.0,
+    163.0,
+    586.0,
+    196.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    267.0,
+    104.0,
+    298.0,
+    134.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    255.0,
+    172.0,
+    264.0,
+    181.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    91.0,
+    280.0,
+    640.0,
+    398.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_090.jpg": [],
+ "scene_091.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    55.0,
+    211.0,
+    471.0,
+    396.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_092.jpg": [],
+ "scene_093.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    176.0,
+    169.0,
+    205.0,
+    195.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    370.0,
+    162.0,
+    392.0,
+    181.0
+   ]
+  }
+ ],
+ "scene_094.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    550.0,
+    177.0,
+    574.0,
+    198.0
+   ]
+  }
+ ],
+ "scene_095.jpg": [],
+ "scene_096.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    239.0,
+    215.0,
+    276.0,
+    251.0
+   ]
+  }
+ ],
+ "scene_097.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    293.0,
+    196.0,
+    326.0,
+    227.0
+   ]
+  }
+ ],
+ "scene_098.jpg": [],
+ "scene_099.jpg": [],
+ "scene_100.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    447.0,
+    61.0,
+    485.0,
+    96.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    390.0,
+    182.0,
+    399.0,
+    194.0
+   ]
+  }
+ ],
+ "scene_101.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    229.0,
+    161.0,
+    250.0,
+    180.0
+   ]
+  }
+ ],
+ "scene_102.jpg": [],
+ "scene_103.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    56.0,
+    255.0,
+    481.0,
+    335.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_104.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    132.0,
+    262.0,
+    453.0,
+    353.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_105.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    293.0,
+    104.0,
+    314.0,
+    122.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    244.0,
+    92.0,
+    264.0,
+    109.0
+   ]
+  }
+ ],
+ "scene_106.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    517.0,
+    115.0,
+    549.0,
+    146.0
+   ]
+  }
+ ],
+ "scene_107.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    130.0,
+    203.0,
+    166.0,
+    235.0
+   ]
+  }
+ ],
+ "scene_108.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    217.0,
+    135.0,
+    238.0,
+    153.0
+   ]
+  }
+ ],
+ "scene_109.jpg": [],
+ "scene_110.jpg": [],
+ "scene_111.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    570.0,
+    162.0,
+    593.0,
+    185.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    217.0,
+    290.0,
+    392.0,
+    363.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_112.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    231.0,
+    288.0,
+    515.0,
+    373.0
+   ],
+   "n_bands": 5
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    401.0,
+    302.0,
+    612.0,
+    373.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_113.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    54.0,
+    104.0,
+    86.0,
+    135.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    507.0,
+    146.0,
+    539.0,
+    176.0
+   ]
+  }
+ ],
+ "scene_114.jpg": [],
+ "scene_115.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    93.0,
+    135.0,
+    112.0,
+    152.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    326.0,
+    193.0,
+    421.0,
+    238.0
+   ],
+   "n_bands": 7
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    468.0,
+    381.0,
+    530.0,
+    407.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_116.jpg": [],
+ "scene_117.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    538.0,
+    134.0,
+    573.0,
+    167.0
+   ]
+  }
+ ],
+ "scene_118.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    53.0,
+    193.0,
+    635.0,
+    238.0
+   ],
+   "n_bands": 33
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    69.0,
+    329.0,
+    604.0,
+    414.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_119.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    66.0,
+    57.0,
+    105.0,
+    94.0
+   ]
+  }
+ ],
+ "scene_120.jpg": [],
+ "scene_121.jpg": [],
+ "scene_122.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    489.0,
+    153.0,
+    502.0,
+    165.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    173.0,
+    261.0,
+    619.0,
+    346.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_123.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    237.0,
+    187.0,
+    269.0,
+    216.0
+   ]
+  }
+ ],
+ "scene_124.jpg": [],
+ "scene_125.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    165.0,
+    263.0,
+    478.0,
+    351.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_126.jpg": [],
+ "scene_127.jpg": [],
+ "scene_128.jpg": [],
+ "scene_129.jpg": [],
+ "scene_130.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    195.0,
+    242.0,
+    403.0,
+    303.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_131.jpg": [],
+ "scene_132.jpg": [],
+ "scene_133.jpg": [],
+ "scene_134.jpg": [],
+ "scene_135.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    205.0,
+    273.0,
+    463.0,
+    435.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_136.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    273.0,
+    51.0,
+    292.0,
+    68.0
+   ]
+  }
+ ],
+ "scene_137.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    318.0,
+    123.0,
+    359.0,
+    159.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    252.0,
+    252.0,
+    493.0,
+    308.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_138.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    555.0,
+    164.0,
+    564.0,
+    175.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    148.0,
+    266.0,
+    424.0,
+    292.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_139.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    474.0,
+    159.0,
+    498.0,
+    179.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    184.0,
+    162.0,
+    198.0,
+    175.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    178.0,
+    296.0,
+    503.0,
+    386.0
+   ],
+   "n_bands": 5
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    373.0,
+    305.0,
+    611.0,
+    386.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_140.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    371.0,
+    179.0,
+    393.0,
+    197.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    88.0,
+    239.0,
+    517.0,
+    316.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_141.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    500.0,
+    118.0,
+    542.0,
+    155.0
+   ]
+  }
+ ],
+ "scene_142.jpg": [],
+ "scene_143.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    164.0,
+    234.0,
+    341.0,
+    258.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_144.jpg": [],
+ "scene_145.jpg": [],
+ "scene_146.jpg": [],
+ "scene_147.jpg": [],
+ "scene_148.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    479.0,
+    127.0,
+    518.0,
+    164.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    28.0,
+    193.0,
+    284.0,
+    235.0
+   ],
+   "n_bands": 16
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    361.0,
+    193.0,
+    469.0,
+    245.0
+   ],
+   "n_bands": 7
+  }
+ ],
+ "scene_149.jpg": [],
+ "scene_150.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    262.0,
+    100.0,
+    297.0,
+    135.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    59.0,
+    299.0,
+    238.0,
+    400.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_151.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    284.0,
+    178.0,
+    317.0,
+    210.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    195.0,
+    136.0,
+    212.0,
+    153.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    131.0,
+    284.0,
+    532.0,
+    375.0
+   ],
+   "n_bands": 4
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    208.0,
+    261.0,
+    283.0,
+    293.0
+   ],
+   "n_bands": 3
+  }
+ ],
+ "scene_152.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    422.0,
+    126.0,
+    438.0,
+    139.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    245.0,
+    296.0,
+    387.0,
+    360.0
+   ],
+   "n_bands": 4
+  }
+ ],
+ "scene_153.jpg": [
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    373.0,
+    108.0,
+    382.0,
+    120.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    373.0,
+    174.0,
+    382.0,
+    186.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    307.0,
+    109.0,
+    316.0,
+    120.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    351.0,
+    153.0,
+    360.0,
+    164.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    395.0,
+    65.0,
+    404.0,
+    76.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    307.0,
+    65.0,
+    316.0,
+    76.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    329.0,
+    153.0,
+    338.0,
+    164.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "orange",
+   "box": [
+    395.0,
+    86.0,
+    404.0,
+    98.0
+   ]
+  }
+ ],
+ "scene_154.jpg": [
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    112.0,
+    164.0,
+    127.0,
+    177.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    218.0,
+    269.0,
+    506.0,
+    345.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_155.jpg": [],
+ "scene_156.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    308.0,
+    53.0,
+    335.0,
+    79.0
+   ]
+  },
+  {
+   "type": "crosswalk",
+   "box": [
+    178.0,
+    276.0,
+    581.0,
+    377.0
+   ],
+   "n_bands": 6
+  }
+ ],
+ "scene_157.jpg": [
+  {
+   "type": "crosswalk",
+   "box": [
+    101.0,
+    283.0,
+    465.0,
+    377.0
+   ],
+   "n_bands": 5
+  }
+ ],
+ "scene_158.jpg": [],
+ "scene_159.jpg": [
+  {
+   "type": "light",
+   "color": "red",
+   "box": [
+    438.0,
+    53.0,
+    477.0,
+    91.0
+   ]
+  },
+  {
+   "type": "light",
+   "color": "green",
+   "box": [
+    254.0,
+    190.0,
+    282.0,
+    214.0
+   ]
+  }
+ ]
+}
